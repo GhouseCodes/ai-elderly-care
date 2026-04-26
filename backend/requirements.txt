@@ -1,0 +1,39 @@
+# FastAPI
+fastapi==0.115.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+python-dotenv==1.0.1
+pydantic[email]==2.9.0
+pydantic-settings==2.5.0
+
+# Database
+sqlalchemy[asyncio]==2.0.35
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+alembic==1.13.0
+pgvector==0.3.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# Redis & Celery
+redis==5.1.0
+celery==5.4.0
+
+# MinIO
+minio==7.2.0
+
+# AI
+httpx==0.27.0
+# openai-whisper removed — incompatible with Python 3.13, use Ollama instead
+
+# WebSockets
+websockets==12.0
+
+# Utils
+Pillow==10.4.0
+python-dateutil==2.9.0
+orjson==3.10.0
+aiofiles==24.1.0

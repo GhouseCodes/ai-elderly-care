@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "ElderCare AI",
+    "slug": "eldercare-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "eldercare",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0a0e1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eldercare.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "ElderCare needs camera access to scan prescriptions and documents.",
+        "NSMicrophoneUsageDescription": "ElderCare needs microphone access for voice journals and commands.",
+        "NSLocationWhenInUseUsageDescription": "ElderCare needs location to send GPS coordinates during emergencies.",
+        "NSMotionUsageDescription": "ElderCare uses motion sensors for fall detection."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0e1a"
+      },
+      "package": "com.eldercare.ai",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      "expo-location",
+      "expo-sensors",
+      "expo-notifications",
+      "expo-asset",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
